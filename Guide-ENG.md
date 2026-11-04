@@ -13,9 +13,6 @@ The game UI is currently in German. Use **Fortsetzen** to resume, the restart bu
 
 Dodge the obstacles and reach **5,000 points**. Touching an obstacle ends your run. Collisions use the visible pixels of each sprite; transparent areas do not count.
 
-<details>
-<summary><strong>Obstacles, jumps and speed</strong></summary>
-
 ### What is coming your way?
 
 | Obstacle                                                                                                   | Your move                                                                     |
@@ -45,11 +42,6 @@ Choose **Fox or Dino** before starting, while paused or after a run. Switching c
 
 Opening the guide pauses the game and releases held inputs. Closing it with the cross, Escape or a click outside **does not automatically resume play**. Losing focus, switching to another tab or scrolling the game out of view also pauses the run.
 
-</details>
-
-<details>
-<summary><strong>The goal, Endless and your high scores</strong></summary>
-
 ### Reaching the goal
 
 Before **5,000 points**, the track clears: the last obstacle leaves the screen normally rather than disappearing when you reach the goal. You remain in control until the target score. The game then takes over, slows the character down and plays the ending **without awarding extra points**.
@@ -77,11 +69,6 @@ Fox and Dino have **separate high scores**, stored only in your browser's Local 
 
 **No cookies are set and no scores are sent to a server.** If Local Storage is blocked, the record only lasts for the current page session. Browser origins have separate storage: the demo on port 8233 does not share its records with felixhenry.de. On the website, the 404 and Minigames pages do share the same records.
 
-</details>
-
-<details>
-<summary><strong>Technical details, files and website integration</strong></summary>
-
 ### One game component, multiple integrations
 
 ```text
@@ -108,5 +95,3 @@ The website build also embeds the same game at `/projekte/minigames`, adds conte
 The guide illustrations in [assets/](assets/) and README previews in [docs/](docs/) are rendered from the original sprites and scenes. Update these exports when the artwork changes. The guide overlay does not start its own animation loop.
 
 When game rules change, update both README languages and the overlay guide in `runner-game/markup.html` so all integrations stay consistent.
-
-</details>
